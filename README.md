@@ -1,5 +1,7 @@
 # Spades Online
 
+![A live hand at the table, all aces, kings, and queens, on a 2s wild table](assets/hero.png)
+
 Play Spades with your friends anywhere in the world, no install, just open a link and sit down at a table.
 
 Live at [spades-online.onrender.com](https://spades-online.onrender.com)
