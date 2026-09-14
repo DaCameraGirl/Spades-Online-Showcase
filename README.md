@@ -1,33 +1,68 @@
-# Spades Online
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:145a32&height=200&section=header&text=%E2%99%A0%EF%B8%8F%20Spades%20Online&fontSize=50&fontColor=f5d998&animation=fadeIn&fontAlignY=35&desc=Pull%20up%20a%20chair%2C%20anywhere%20in%20the%20world&descAlignY=58&descSize=18&descColor=f5d998" width="100%" alt="Spades Online banner" />
+</p>
 
-![A live hand at the table, all aces, kings, and queens, on a 2s wild table](assets/hero.png)
+<p align="center">
+  <a href="https://spades-online.onrender.com"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_PLAY_LIVE-spades--online.onrender.com-145a32?style=for-the-badge&logo=vercel&logoColor=f5d998" alt="Play live" /></a>
+</p>
 
-Play Spades with your friends anywhere in the world, no install, just open a link and sit down at a table.
+<p align="center">
+  <img src="https://img.shields.io/badge/status-%F0%9F%9F%A2_production-145a32?style=flat-square&labelColor=0b1f3a&color=145a32" alt="status" />
+  <img src="https://img.shields.io/badge/deploy-Render-0b1f3a?style=flat-square&logo=render&logoColor=f5d998" alt="Render" />
+  <img src="https://img.shields.io/badge/realtime-Socket.IO-0b1f3a?style=flat-square&logo=socketdotio&logoColor=f5d998" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/server-Node.js%20%2F%20Express-0b1f3a?style=flat-square&logo=node.js&logoColor=f5d998" alt="Node.js / Express" />
+</p>
 
-Live at [spades-online.onrender.com](https://spades-online.onrender.com)
+<p align="center">
+  <img src="assets/hero.png" width="100%" alt="A live hand at the table, all aces, kings, and queens, on a 2s wild table" />
+</p>
 
-## What it is
+Spades Online is a Pogo style Spades lobby built for playing with real people, not just bots. Open a link, pick a table, and you're seated with players joining from anywhere in the world.
 
-A Pogo style Spades lobby built from the ground up for playing with real people instead of just bots. Pick a room, pick a table, and you're seated with players connecting from anywhere.
+```mermaid
+%%{init: {'theme': 'dark'}}%%
+flowchart LR
+  A["🚪 Pick a room"] --> B["🪑 Pick a table"]
+  B --> C["🃏 Take a seat or watch"]
+  C --> D["🎲 Play the hand"]
+  D --> E["🏆 First to the stake wins"]
 
-## Highlights
+  style A fill:#0b1f3a,stroke:#f5d998,color:#f5d998
+  style B fill:#0b1f3a,stroke:#f5d998,color:#f5d998
+  style C fill:#0b1f3a,stroke:#f5d998,color:#f5d998
+  style D fill:#0b1f3a,stroke:#33a06f,color:#f5d998
+  style E fill:#0b1f3a,stroke:#33a06f,color:#f5d998
+```
 
-Three rooms, Beginner, Advance, and Expert, each holding 25 live tables you can drop into any time.
+## 🏛️ The lobby
 
-Real accounts with a rating system that tracks your skill across matches, not just a cosmetic number.
+- 🚪 Three rooms, Beginner, Advance, and Expert, each holding 25 live numbered tables
+- 💬 Room chat and table chat, synced live for everyone browsing that room
+- 👀 Click a filled seat to spectate that specific player, hosts can boot a spectator any time
+- 🔒 Lock a table off the public grid and share the code with your own group instead
+- 🔴 Table cards update the moment anyone sits, leaves, or starts a hand
 
-Watch a friend play as a spectator, chat at the table or in the room, and lock a table with a code so it's just your group.
+## 🃏 At the table
 
-A house rule that puts all four 2s at the top of their suit for a faster, wilder version of the classic game, sitting right alongside the standard rules everyone already knows.
+- 🎖️ Real accounts with a rating that tracks your skill across matches, not a cosmetic number
+- 🗳️ Vote kick for a stuck or disruptive player
+- ⏱️ Optional host set turn timer, an away player's seat plays itself until they're back
+- ⚙️ Host controlled table settings, stake, nil rules, low club lead, and more, all live server state
+- 🔁 Reconnect within a grace period and keep your seat, hand, and score
 
-Dealing and trick animations, table sound, and a review button to look back at the last trick before it's gone.
+## 🎴 The game
 
-An away system that hands your seat to a bot if you step away, and gives it back the moment you return.
+- ♠️ Standard ace high Spades by default
+- 🃎 An optional "2s wild" house rule the host can flip on, all four deuces jump to the top of their suit
+- 🏆 A real match end, first team to cross the table's stake wins instead of dealing forever
+- 🎬 Dealing and trick throw animation, table sound, dealer callouts
+- ⏮️ A "Last Trick" button to review the hand that just happened
 
-Host controlled table settings like stake, nil rules, and turn timers, so every table can feel different.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:145a32&height=110&section=footer" width="100%" alt="" />
+</p>
 
-## Built by
-
-Angela, also known as DaCameraGirl. A solo project built out fast and kept running live for real games with real people.
-
-Want to play right now, head to [spades-online.onrender.com](https://spades-online.onrender.com).
+<p align="center">
+  Source is private. This is a public showcase of the game.<br>
+  Built by <b>Angela Hudson</b> · <a href="https://github.com/DaCameraGirl">DaCameraGirl</a>
+</p>
