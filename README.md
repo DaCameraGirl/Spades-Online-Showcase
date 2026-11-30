@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-%F0%9F%9F%A2_production-145a32?style=flat-square&labelColor=0b1f3a&color=145a32" alt="status" />
+  <img src="https://img.shields.io/badge/status-public%20showcase-145a32?style=flat-square&labelColor=0b1f3a&color=145a32" alt="Public showcase" />
   <img src="https://img.shields.io/badge/deploy-Render-0b1f3a?style=flat-square&logo=render&logoColor=f5d998" alt="Render" />
   <img src="https://img.shields.io/badge/realtime-Socket.IO-0b1f3a?style=flat-square&logo=socketdotio&logoColor=f5d998" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/server-Node.js%20%2F%20Express-0b1f3a?style=flat-square&logo=node.js&logoColor=f5d998" alt="Node.js / Express" />
@@ -57,6 +57,24 @@ flowchart LR
 - 🏆 A real match end, first team to cross the table's stake wins instead of dealing forever
 - 🎬 Dealing and trick throw animation, table sound, dealer callouts
 - ⏮️ A "Last Trick" button to review the hand that just happened
+
+## Project status and scope
+
+This public repository is a showcase, not the application source. The game
+source is maintained separately and is private; setup, build, and self-hosting
+instructions are therefore not available here. The feature list and technology
+badges above describe the published project, but could not be independently
+verified against its source during this documentation review.
+
+The live link returned HTTP 200 on 2026-11-30 and served a page titled
+“RetroArcade Spades.” Gameplay, multiplayer behavior, and the production
+deployment were not tested. The existing `assets/hero.png` image shows one
+in-progress table state; it does not demonstrate every listed feature.
+
+## License
+
+No `LICENSE` file is included in this showcase repository, so no license grant
+is documented here. Do not assume permission to reuse the game or its assets.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f3a,100:145a32&height=110&section=footer" width="100%" alt="" />
